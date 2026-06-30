@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5e0020/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5e0020/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上洞玄靈寶飛行三界通微內思妙經
+  date: '2015-08-29 02:06:55.350293'
+  source:
+    repository: kanripo
+    path: KR5e0020
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5e0020_000-HFL.yaml, hash: 'sha256:e3f78d55c92fbea37c2948672498dea92626672e77662cf00eb676b274e4cb5a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5e0020_000-HFL.markers.yaml, hash: 'sha256:c07297eff076a9f63ca99744d31efba7894e189a84a29703d0303fb4baa2c2c1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5e0020_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 3954
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:34f646a81976a3f443ad3bfc3c4d575b7ce40b3b860247ec103c64a66051f940
